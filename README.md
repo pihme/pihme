@@ -1,9 +1,6 @@
 <!-- Profile README icons, curated from finished Designer assets. Paths relative to pihme/pihme.
      Heroes use <picture>, list items use fixed variants. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/freigeist-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/freigeist-light.svg"><img src="assets/freigeist-light.svg" width="56" height="56" align="left" alt="Freigeist logo"></picture> **[Freigeist](https://pihme.github.io/freigeist/)** is a running blog, closer to a stream of consciousness: notes on building software in the age of AI, written as I go.
-<br clear="left">
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hobelbank-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hobelbank-light.svg"><img src="assets/hobelbank-universal.svg" width="56" height="56" align="left" alt="Hobelbank logo"></picture> **[Hobelbank](https://pihme.github.io/hobelbank/)** is the umbrella over the projects below. They share one question: how do you build software in the age of AI? Each project takes on one part of the answer, from the world an agent works in to the guards on its way out.
 <br clear="left">
 
